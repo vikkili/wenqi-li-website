@@ -87,6 +87,10 @@ html[data-lang="zh"] .mentee-heading{text-transform:none;letter-spacing:.06em}
 .mentee-list li:last-child{border-bottom:none}
 .mentee-name{font-size:.95rem;font-weight:600;color:var(--text)}
 .mentee-meta{font-size:.85rem;color:var(--text-dim);margin-top:.1rem;line-height:1.6}
+.mentee-works{list-style:none;margin:.5rem 0 0}
+.mentee-list .mentee-works li{padding:0 0 0 .95rem;border-bottom:none;position:relative;font-size:.82rem;color:var(--text-dim);line-height:1.65;margin-top:.25rem}
+.mentee-list .mentee-works li::before{content:'';position:absolute;left:.1rem;top:.68em;width:4px;height:4px;background:var(--text-muted);border-radius:50%}
+.work-venue{color:var(--text-muted)}
 
 /* Advising */
 .advising-note{color:var(--text-dim);font-size:.95rem;margin-bottom:1.2rem;line-height:1.8}
@@ -154,12 +158,15 @@ footer a{color:var(--text-dim)}
         <div class="course-body">
           <div class="course-item">
             <div class="course-name"><span class="lang-en">Human–AI Interaction</span><span class="lang-zh">人智交互</span></div>
+            <div class="course-meta"><span class="lang-en">Graduate course · Fall 2027</span><span class="lang-zh">研究生课程 · 2027 秋</span></div>
           </div>
           <div class="course-item">
             <div class="course-name"><span class="lang-en">Design of Digital Cultural Experiences</span><span class="lang-zh">数字文化体验设计</span></div>
+            <div class="course-meta"><span class="lang-en">Undergraduate course · Spring 2027</span><span class="lang-zh">本科生课程 · 2027 春</span></div>
           </div>
           <div class="course-item">
             <div class="course-name"><span class="lang-en">Smart Libraries</span><span class="lang-zh">智慧图书馆</span></div>
+            <div class="course-meta"><span class="lang-en">Undergraduate course · Spring 2027</span><span class="lang-zh">本科生课程 · 2027 春</span></div>
           </div>
         </div>
       </li>
@@ -220,11 +227,11 @@ footer a{color:var(--text-dim)}
 
   <section class="fade-up d3" style="margin-bottom:2rem">
     <h2 class="section-title"><span class="lang-en">Mentoring</span><span class="lang-zh">学生指导</span></h2>
-    <p class="advising-note"><span class="lang-en">I consider teaching and mentoring the most rewarding part of a faculty's work, and I genuinely enjoy working alongside students. If you are interested in digital cultural heritage, human–AI interaction, data behavior, or digital humanities, please <a href="mailto:wenqili@pku.edu.cn">email me</a>— and feel free to ask me for a coffee chat any time.</span><span class="lang-zh">我始终认为指导学生是教师最重要的职责，也很享受和学生共事。如果你对数字文化遗产、人机交互、数据行为、数字人文等方向感兴趣，欢迎<a href="mailto:wenqili@pku.edu.cn">来信与我联系</a>，也欢迎随时约我 coffee chat。</span></p>
+    <p class="advising-note"><span class="lang-en">I consider teaching and mentoring the most rewarding part of a faculty's work, and I genuinely enjoy working alongside students. If you are interested in human–computer interaction, digital cultural heritage, user behavior, or digital humanities, please <a href="mailto:wenqili@pku.edu.cn">email me</a>— and feel free to ask me for a coffee chat any time. I am currently recruiting professional master's students in Library &amp; Information Science and in Publishing, and I also supervise undergraduate research projects and theses.</span><span class="lang-zh">我认为指导学生是教师最重要的职责，也很享受和学生共事。如果你对人机交互、数字文化遗产、用户行为、数字人文等方向感兴趣，欢迎<a href="mailto:wenqili@pku.edu.cn">来信与我联系</a>，也欢迎随时约我 coffee chat。目前招收图情专硕、出版专硕，并指导本科生科研和毕业论文。</span></p>
     <ul class="advising-points">
-      <li><span class="lang-en">What I ask for above all is a sense of responsibility — that matters more than anything else.</span><span class="lang-zh">我希望你有责任心，这是最重要的。</span></li>
-      <li><span class="lang-en">I will do everything I can to support whatever career you are aiming for, in academia or in industry. I will help you attend international conferences or find internships at technology companies.</span><span class="lang-zh">我将尽我所能帮助你参加国际学术会议、进入科技企业实习，支持你任何的职业发展目标，无论你选择学术还是业界工作。</span></li>
-      <li><span class="lang-en">Curiosity, maker spirit, and creativity are all pluses. I hope you'll bring me some inspiration too.</span><span class="lang-zh">好奇心、设计动手能力、创造力是加分项，期待你能带给我灵感！</span></li>
+      <li><span class="lang-en">I hope you have a sense of responsibility.</span><span class="lang-zh">希望你有责任心。</span></li>
+      <li><span class="lang-en">Whether you choose academia or industry, I will do everything I can to support your career goals.</span><span class="lang-zh">无论你选择学术还是业界工作，我将尽我所能支持你的职业发展目标。</span></li>
+      <li><span class="lang-en">Curiosity, maker spirit, and creativity are all pluses!</span><span class="lang-zh">好奇心、设计动手能力、创造力是加分项！</span></li>
     </ul>
 
     <h3 class="mentee-heading"><span class="lang-en">Students I Have Mentored</span><span class="lang-zh">Mentor 过的学生</span></h3>
@@ -232,48 +239,78 @@ footer a{color:var(--text-dim)}
       <li>
         <div class="mentee-name"><span class="lang-en">Ke Yu</span><span class="lang-zh">虞珂</span></div>
         <div class="mentee-meta"><span class="lang-en">Undergraduate, class of 2029 · AI application in cultural heritage</span><span class="lang-zh">25 级本科生 · 研究方向：文化遗产中的人工智能应用</span></div>
+        <ul class="mentee-works">
+          <li><span class="lang-en">&ldquo;Audience Experience and Cultural Understanding in Generative Cultural Heritage Interaction&rdquo; <span class="work-venue">· Challenge Cup student research project</span></span><span class="lang-zh">「生成式文化遗产互动中的观众体验与文化理解研究」<span class="work-venue"> · 「挑战杯」学生课外学术科技作品竞赛</span></span></li>
+        </ul>
       </li>
       <li>
         <div class="mentee-name"><span class="lang-en">Xinran Bi</span><span class="lang-zh">毕心然</span></div>
-        <div class="mentee-meta"><span class="lang-en">M.A. in Publishing, class of 2028</span><span class="lang-zh">26 级出版学硕士</span></div>
+        <div class="mentee-meta"><span class="lang-en">M.A. in Publishing, class of 2028 · Older adults' interaction with AI, dialect corpora</span><span class="lang-zh">26 级出版学硕士 · 研究方向：老年人的 AI 交互行为、方言语料库</span></div>
       </li>
       <li>
         <div class="mentee-name"><span class="lang-en">Jiayi Zhou</span><span class="lang-zh">周嘉仪</span></div>
-        <div class="mentee-meta"><span class="lang-en">M.A. in Publishing, class of 2028</span><span class="lang-zh">26 级出版学硕士</span></div>
+        <div class="mentee-meta"><span class="lang-en">M.A. in Publishing, class of 2028 · Game user behavior, game publishing</span><span class="lang-zh">26 级出版学硕士 · 研究方向：游戏用户行为、游戏出版</span></div>
       </li>
       <li>
         <div class="mentee-name"><span class="lang-en">Xiyuan Wang</span><span class="lang-zh">王熙源</span></div>
-        <div class="mentee-meta"><span class="lang-en">Undergraduate, class of 2028 · Human–AI co-creation</span><span class="lang-zh">24 级本科生 · 研究方向：人智共创</span></div>
+        <div class="mentee-meta"><span class="lang-en">Undergraduate, class of 2028 · Child–AI co-creation in picture books</span><span class="lang-zh">24 级本科生 · 研究方向：儿童绘本人智共创</span></div>
+        <ul class="mentee-works">
+          <li><span class="lang-en">&ldquo;Types of Distortion and Repair Mechanisms for Intangible Cultural Heritage Craft Knowledge in AI Narrative Generation: The Case of Su Embroidery&rdquo; <span class="work-venue">· Challenge Cup student research project</span></span><span class="lang-zh">「非遗技艺知识在 AI 叙事生成中的失真类型与修复机制——以苏绣为例」<span class="work-venue"> · 「挑战杯」学生课外学术科技作品竞赛</span></span></li>
+        </ul>
       </li>
       <li>
         <div class="mentee-name"><span class="lang-en">Qingyu Li</span><span class="lang-zh">黎清宇</span></div>
-        <div class="mentee-meta"><span class="lang-en">M.S. in Artificial Intelligence, Beijing Forestry University, class of 2027 · Data behavior in digital humanities research</span><span class="lang-zh">北京林业大学人工智能 24 级硕士 · 研究方向：数字人文研究中的数据行为</span></div>
+        <div class="mentee-meta"><span class="lang-en">M.S. in Artificial Intelligence, Beijing Forestry University, class of 2027 · Cultural heritage data annotation, human–AI knowledge symbiosis</span><span class="lang-zh">北京林业大学人工智能 24 级硕士 · 研究方向：文化遗产数据标注、人机知识互生</span></div>
+        <ul class="mentee-works">
+          <li><span class="lang-en">&ldquo;User Annotation Behavior and Knowledge Externalization in Intelligent Annotation of Traditional Culture Videos&rdquo; <span class="work-venue">· Annual Conference on Information Behavior, 2026</span></span><span class="lang-zh">「面向传统文化视频智能标注的用户标注行为与知识显化研究」<span class="work-venue"> · 信息行为年会 2026</span></span></li>
+        </ul>
       </li>
       <li>
         <div class="mentee-name"><span class="lang-en">Zeyang Luo</span><span class="lang-zh">罗泽阳</span></div>
-        <div class="mentee-meta"><span class="lang-en">M.A. in Publishing, class of 2027 · Papers and talks at iConference 2026 and ASIS&amp;T 2026</span><span class="lang-zh">25 级出版学硕士 · 于 iConference 2026、ASIS&amp;T 2026 发表论文并做口头汇报</span></div>
+        <div class="mentee-meta"><span class="lang-en">M.A. in Publishing, class of 2027</span><span class="lang-zh">25 级出版学硕士</span></div>
+        <ul class="mentee-works">
+          <li><span class="lang-en">&ldquo;Exploring Immersive Cultural Heritage Experiences: A User Study of a VR Application Featuring Ancient Manuscript&rdquo; <span class="work-venue">· Information Research, 2026 (iConference 2026)</span></span><span class="lang-zh">「Exploring Immersive Cultural Heritage Experiences: A User Study of a VR Application Featuring Ancient Manuscript」<span class="work-venue"> · Information Research 2026（iConference 2026）</span></span></li>
+          <li><span class="lang-en">&ldquo;Task Perception and Volunteer Performance in Crowdsourced Ancient Text Digitization&rdquo; <span class="work-venue">· ASIS&amp;T 2026, oral presentation</span></span><span class="lang-zh">「Task Perception and Volunteer Performance in Crowdsourced Ancient Text Digitization」<span class="work-venue"> · ASIS&amp;T 2026，口头汇报</span></span></li>
+        </ul>
       </li>
       <li>
         <div class="mentee-name"><span class="lang-en">Jiaxing Yang &amp; Yanan Wu</span><span class="lang-zh">杨佳兴、吴亚南</span></div>
-        <div class="mentee-meta"><span class="lang-en">Undergraduates, class of 2027 · Talk at CDH 2026, poster at ASIS&amp;T</span><span class="lang-zh">23 级本科生 · 于 CDH 2026 口头汇报，于 ASIS&amp;T 发表海报</span></div>
+        <div class="mentee-meta"><span class="lang-en">Undergraduates, class of 2027</span><span class="lang-zh">23 级本科生</span></div>
+        <ul class="mentee-works">
+          <li><span class="lang-en">&ldquo;Methodological Framework for Generative AI-Empowered Revitalization of Documentary Heritage&rdquo; <span class="work-venue">· Library Journal, 2026</span></span><span class="lang-zh">「AIGC 赋能图书馆典藏活化的方法与路径研究」<span class="work-venue"> · 《图书馆杂志》2026</span></span></li>
+          <li><span class="lang-en">&ldquo;Towards a Methodological Framework for GenAI-Empowered Activation of Documentary Heritage&rdquo; <span class="work-venue">· ASIS&amp;T 2026, poster</span></span><span class="lang-zh">「Towards a Methodological Framework for GenAI-Empowered Activation of Documentary Heritage」<span class="work-venue"> · ASIS&amp;T 2026，海报</span></span></li>
+          <li><span class="lang-en"><span class="work-venue">Oral presentation at CDH 2026</span></span><span class="lang-zh"><span class="work-venue">于 CDH 2026 口头汇报</span></span></li>
+        </ul>
       </li>
       <li>
         <div class="mentee-name"><span class="lang-en">Chenyu Zhang</span><span class="lang-zh">张晨昱</span></div>
-        <div class="mentee-meta"><span class="lang-en">M.A. in Publishing, class of 2026 · Talk at ASIS&amp;T and Best Paper Award</span><span class="lang-zh">24 级出版学硕士 · 于 ASIS&amp;T 口头汇报并获 Best Paper</span></div>
+        <div class="mentee-meta"><span class="lang-en">M.A. in Publishing, class of 2026</span><span class="lang-zh">24 级出版学硕士</span></div>
+        <ul class="mentee-works">
+          <li><span class="lang-en">&ldquo;Engaging with AI in Crowdsourced Digitization of Ancient Texts: User Perception and Interaction&rdquo; <span class="work-venue">· ASIS&amp;T 2025, oral presentation, Best Paper Award</span></span><span class="lang-zh">「Engaging with AI in Crowdsourced Digitization of Ancient Texts: User Perception and Interaction」<span class="work-venue"> · ASIS&amp;T 2025，口头汇报，获 Best Paper</span></span></li>
+        </ul>
       </li>
       <li>
         <div class="mentee-name"><span class="lang-en">Jinghan Zhang &amp; Junyang Ma</span><span class="lang-zh">张景涵、马郡阳</span></div>
-        <div class="mentee-meta"><span class="lang-en">Undergraduates, class of 2026 · Paper and talk at CHI 2026</span><span class="lang-zh">22 级本科生 · 于 CHI 2026 发表论文并做口头汇报</span></div>
+        <div class="mentee-meta"><span class="lang-en">Undergraduates, class of 2026</span><span class="lang-zh">22 级本科生</span></div>
+        <ul class="mentee-works">
+          <li><span class="lang-en">&ldquo;From Platform Data to Personal Insight: How Users Make Sense of and Reflect on Personalized Social Media Annual Recaps&rdquo; <span class="work-venue">· ACM CHI 2026, oral presentation</span></span><span class="lang-zh">「From Platform Data to Personal Insight: How Users Make Sense of and Reflect on Personalized Social Media Annual Recaps」<span class="work-venue"> · ACM CHI 2026，口头汇报</span></span></li>
+        </ul>
       </li>
       <li>
         <div class="mentee-name"><span class="lang-en">Zisheng Liu &amp; Haolei Liu</span><span class="lang-zh">刘子声、刘浩蕾</span></div>
-        <div class="mentee-meta"><span class="lang-en">Undergraduates, class of 2026 · Poster at CSCW, Undergraduate Research Award</span><span class="lang-zh">22 级本科生 · 于 CSCW 发表海报，获本科生科研奖</span></div>
+        <div class="mentee-meta"><span class="lang-en">Undergraduates, class of 2026 · Undergraduate Research Award</span><span class="lang-zh">22 级本科生 · 获本科生科研奖</span></div>
+        <ul class="mentee-works">
+          <li><span class="lang-en">&ldquo;I Feel Recognized and Developed a Sense of Belonging: Sustaining Volunteer Participation in Ancient Text Collation&rdquo; <span class="work-venue">· CSCW 2025, poster</span></span><span class="lang-zh">「I Feel Recognized and Developed a Sense of Belonging: Sustaining Volunteer Participation in Ancient Text Collation」<span class="work-venue"> · CSCW 2025，海报</span></span></li>
+        </ul>
       </li>
       <li>
         <div class="mentee-name"><span class="lang-en">Tzu-yi Ho</span><span class="lang-zh">何姿谊</span></div>
-        <div class="mentee-meta"><span class="lang-en">M.S. in Information Science, class of 2021 · Paper published at iConference</span><span class="lang-zh">19 级情报学硕士 · 论文发表于 iConference</span></div>
+        <div class="mentee-meta"><span class="lang-en">M.S. in Information Science, class of 2021</span><span class="lang-zh">19 级情报学硕士</span></div>
+        <ul class="mentee-works">
+          <li><span class="lang-en">&ldquo;Towards a Useful Chinese Annotation Tool: An Examination of Annotators' Practice and Needs&rdquo; <span class="work-venue">· iConference 2023</span></span><span class="lang-zh">「Towards a Useful Chinese Annotation Tool: An Examination of Annotators' Practice and Needs」<span class="work-venue"> · iConference 2023</span></span></li>
+        </ul>
       </li>
-</ul>
+    </ul>
   </section>
 </main>
 
